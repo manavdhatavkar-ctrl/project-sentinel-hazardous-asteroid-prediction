@@ -305,7 +305,7 @@ The project was developed using Python **3.12.10**. The dependencies and version
 
 ### 1. Clone the repository
 
-After the repository has been published, clone it using its GitHub URL:
+Clone it using its GitHub URL:
 
 ```bash
 git clone https://github.com/manavdhatavkar-ctrl/project-sentinel-hazardous-asteroid-prediction.git
